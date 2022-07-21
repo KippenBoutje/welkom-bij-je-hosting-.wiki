@@ -9,4 +9,4 @@ Download paper voor je server:
 
 ![image](https://user-images.githubusercontent.com/109759585/180288489-21ce4207-9ecb-4d4f-a646-6cecca728029.png)
 
-Heb je dit gedaan? Ga dan naar de volgende stap
+Heb je dit gedaan? Ga dan naar [Stap 2](https://github.com/KippenBoutje/welkom-bij-je-hosting-/wiki/Paper-Stap-2)
