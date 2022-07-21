@@ -15,4 +15,4 @@ Zo zou het eruit moeten zien!
 
 Nu werkt anti-xray sla wel het bestandje op met het knopje rechts onderin! Je kan daarna je server opnieuw opstarten en het uittesten!
 
-Ga nu naar stap 3
+Ga nu naar [Stap 3](https://github.com/KippenBoutje/welkom-bij-je-hosting-/wiki/Paper-Stap---3)
